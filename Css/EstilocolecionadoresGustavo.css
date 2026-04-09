@@ -1,0 +1,402 @@
+body {
+    margin: 0;
+    font-family: 'Arial';
+}
+
+
+.header {
+    background: #2d0a57;
+    color: white;
+}
+
+
+.topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+
+.logo {
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 14px;
+}
+
+
+.busca {
+    width: 350px;
+    padding: 6px;
+    border: none;
+    background: #ddd;
+}
+
+
+.icons i {
+    margin-left: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 10px;
+    background: #2d0a57;
+    font-size: 12px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.beneficios {
+    display: flex;
+    justify-content: space-around;
+    background: #3b0f6f;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.beneficios strong {
+    font-size: 18px;
+}
+
+.beneficios small {
+    font-size: 11px;
+}
+
+
+.marcas {
+    text-align: center;
+    padding: 40px 20px 10px;
+    background: #f5f5f5;
+}
+
+.marcas h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.logos img {
+    height: 25px;
+    opacity: 0.8;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.card {
+    width: 280px;
+    background: #000;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+
+.card button {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: #ffcc00;
+    border: none;
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.card button:hover {
+    background: #e6b800;
+}
+
+
+.lancamentos {
+    background: #f5f5f5;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.titulo span {
+    flex: 1;
+    height: 1px;
+    background: #999;
+}
+
+.titulo h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+
+.carrossel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    position: relative;
+}
+
+.seta {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #000;
+}
+
+
+.produtos {
+    display: flex;
+    gap: 60px;
+    padding: 0 20px;
+}
+
+.produto {
+    width: 220px;
+}
+
+.produto img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.produto p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+.preco {
+    background: #3b0f70;
+    color: #fff;
+    padding: 10px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 10px auto;
+    font-weight: bold;
+}
+
+
+.comprar {
+    background: #fff;
+    border: 1px solid #000;
+    padding: 6px 12px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.comprar:hover {
+    background: #000;
+    color: #fff;
+}
+
+
+.mais-vendidos {
+    background: #f5f5f5;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.mais-vendidos .produto img {
+    width: 180px;
+    margin-bottom: 15px;
+}
+
+
+.mais-vendidos {
+    background: #f3f3f3;
+    padding: 50px 0;
+}
+
+
+.titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.titulo span {
+    flex: 1;
+    height: 1px;
+    background: #999;
+    margin: 0 20px;
+}
+
+.titulo h2 {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+
+.carrossel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.produtos {
+    display: flex;
+    gap: 100px;
+}
+
+.produto {
+    text-align: center;
+    width: 220px;
+}
+
+
+.produto img {
+    width: 170px;
+    height: 230px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+
+.produto p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+
+.preco {
+    background: #4b0082;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 25px;
+    display: inline-block;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+
+.comprar {
+    border: 1px solid #000;
+    background: transparent;
+    padding: 6px 18px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.comprar:hover {
+    background: #000;
+    color: #fff;
+}
+
+
+.seta {
+    position: absolute;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    top: 35%;
+}
+
+.esquerda {
+    left: 30px;
+}
+
+.direita {
+    right: 30px;
+}
+
+.footer {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    width: 18%;
+    min-width: 180px;
+}
+
+.footer h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 5px 0;
+    color: #ccc;
+}
+
+.pagamentos img {
+    width: 40px;
+    margin-right: 5px;
+}
+
+.social img {
+    width: 40px;
+    margin: 5px;
+}
+
+.selo {
+    width: 120px;
+}
+
+.footer-bottom {
+    background: #5a2ca0;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
